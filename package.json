@@ -1,6 +1,6 @@
 {
   "name": "@local/dsh-parent-instructions",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "private": true,
   "type": "module",
   "description": "Add parent-workspace AGENTS.md guidance to nested workspaces and define the parent-root marker in Settings.",
@@ -41,12 +41,13 @@
     "test": "node test/lifecycle.test.mjs"
   },
   "engines": {
-    "node": ">=20.0.0"
+    "node": ">=20.0.0",
+    "dsh": "^0.3.0-rc.1"
   },
   "dependencies": {
     "@deepseek-ai/schemastery": "3.18.4"
   },
   "peerDependencies": {
-    "@deepseek-ai/dsh": "^0.2.2-rc.3"
+    "@deepseek-ai/dsh": "^0.3.0-rc.1"
   }
 }
