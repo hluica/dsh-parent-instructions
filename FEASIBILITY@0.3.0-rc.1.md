@@ -26,4 +26,6 @@
 - 0.3 起不再在每次组装前校验工作目录；目录消失后本插件拿到的仍是记录路径，
   但它逐文件 `statSync` 并整体 `try/catch`，不会抛错或阻塞请求。
 - 验证：构建全绿；重启 Host 后在嵌套仓库会话确认父级指令段落正常。
-- **待重启**：运行时验证需在 Host 重启后进行。
+- **运行期验证（已在本会话完成）**：重新启用后返回 `application: applied`，
+  Host 行 `include:dsh-parent-instructions` 为 `fiberPhase: active`，
+  `settings.general.item` 的 `parent-root-marker` 条目 active。无需重启。
