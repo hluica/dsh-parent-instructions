@@ -1,6 +1,6 @@
 # @local/dsh-parent-instructions — 父工作区指导
 
-最后实质性修改于Harness版本：0.3.0-rc.1
+最后实质性修改于Harness版本：0.4.0-rc.1
 
 让**子工作区**（尤其是自身带 `.git` 的嵌套工作区）在保留自身指导文本的同时，额外获得**父工作区链**中的 `AGENTS.md` 家族指导。
 
@@ -172,7 +172,7 @@ plugin_manager: action=install_bundle, target=<local-plugins/dsh-parent-instruct
 
 ## 运行期版本契约
 
-`engines.dsh` 声明 `^0.3.0-rc.1`（存在时由它单独决定是否装载），`peerDependencies["@deepseek-ai/dsh"]` 同步为同一范围。不满足时 DSH 会跳过该 bundle 并报 `incompatible-version`；升级大版本时先核对并适配，不要用版本豁免代替。
+`engines.dsh` 声明 `^0.4.0-rc.1`（存在时由它单独决定是否装载），`peerDependencies["@deepseek-ai/dsh"]` 同步为同一范围。不满足时 DSH 会跳过该 bundle 并报 `incompatible-version`；升级大版本时先核对并适配，不要用版本豁免代替。
 
 ---
 
