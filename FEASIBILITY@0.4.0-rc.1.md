@@ -21,4 +21,4 @@
 ### 问题与解决办法
 
 - 无源码问题；`npm run verify` 全绿（Host 契约与 lifecycle 测试）；验证前清理了系统自动重建的 `.DS_Store`。`plugin_manager.list_bundles` 显示本 bundle 为 `enabled: true` 且无 `error`。
-- **待重启**：当前 Host 进程尚未载入该插件，父工作区指导与设置页需重启 DSH 后确认。
+- **运行期验证（2026-12-27 重启后）**：`plugin_manager.list_plugins` 中 `include:dsh-parent-instructions` 为 `enabled: true`、`fiberPhase: active`、无错误；`list_bundles` 中本 bundle 版本 `0.1.3`、`enabled: true`、`error: null`；用户重启后肉眼检查 UI 无错误、新建会话正常。
